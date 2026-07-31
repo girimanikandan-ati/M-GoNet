@@ -1,0 +1,25 @@
+{
+  "config": {
+    "coreset_size": 20000,
+    "presample_cap": 400000,
+    "quantile": 99,
+    "row_start_frac": 0.35,
+    "extract_batch_size": 64,
+    "score_batch_size": 32,
+    "seed": 0
+  },
+  "threshold": 34.3665885925293,
+  "test_metrics": {
+    "auroc": 0.9999506435213815,
+    "precision": 0.9166666666666666,
+    "recall": 0.990990990990991,
+    "f1": 0.9523809523809523,
+    "threshold": 34.3665885925293,
+    "n": 3214,
+    "n_traversable": 3103,
+    "n_hazard": 111
+  },
+  "model_name": "facebook/dinov2-small",
+  "hidden_size": 384,
+  "grid_size": 16
+}

@@ -1,0 +1,15 @@
+{
+  "2026-06-23-12-11-54-zeta-ati_customer-ati_location-ati_site-manual__stopped_obstacle_frame_00000779_t_1782196992.468474_duration_0.720s_sample_1": [],
+  "2026-06-23-12-11-54-zeta-ati_customer-ati_location-ati_site-manual__stopped_obstacle_frame_00001246_t_1782197039.169202_duration_1.041s_sample_0": [],
+  "2026-06-23-12-11-54-zeta-ati_customer-ati_location-ati_site-manual__stopped_obstacle_frame_00002727_t_1782197187.273649_duration_0.976s_sample_0": [],
+  "2026-06-23-12-32-49-zeta-ati_customer-ati_location-ati_site-manual__stopped_obstacle_frame_00004444_t_1782198613.361994_duration_2.031s_sample_0": [],
+  "stopped_obstacle_frame_00005468_t_1783940242.951335_duration_9.487s_sample_0": [
+    [
+      330,
+      400,
+      90,
+      400
+    ]
+  ],
+  "stopped_obstacle_frame_00007109_t_1783940406.974162_duration_5.187s_sample_0": []
+}

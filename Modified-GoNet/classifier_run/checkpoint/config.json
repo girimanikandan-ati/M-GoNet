@@ -1,0 +1,41 @@
+{
+  "row_start_frac": 0.5,
+  "max_train_positive": 2000,
+  "max_train_negative": null,
+  "max_val_positive": 300,
+  "max_val_negative": null,
+  "label_mode": "whole_image",
+  "hazard_boxes_path": null,
+  "extract_batch_size": 32,
+  "heatmap_max_images": 30,
+  "train_batch_size": 256,
+  "epochs": 40,
+  "lr": 0.001,
+  "dropout": 0.2,
+  "hidden_dim": 128,
+  "seed": 0,
+  "row_start": 8,
+  "grid_size": 16,
+  "img_size": 224,
+  "model_name": "facebook/dinov2-small",
+  "hidden_size": 384,
+  "imagenet_mean": [
+    0.48500001430511475,
+    0.4560000002384186,
+    0.4059999883174896
+  ],
+  "imagenet_std": [
+    0.2290000021457672,
+    0.2240000069141388,
+    0.22499999403953552
+  ],
+  "label_convention": {
+    "0": "traversable (positive_L/R folder)",
+    "1": "non-traversable/hazard (negative_L/R folder)"
+  },
+  "final_patch_auroc": 0.9999790948151536,
+  "final_patch_precision": 0.9995541685242978,
+  "final_patch_recall": 0.9977254746835443,
+  "final_patch_f1": 0.998638984434931,
+  "final_image_auroc": 0.9983333333333334
+}

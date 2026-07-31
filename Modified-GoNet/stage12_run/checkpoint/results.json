@@ -1,0 +1,17 @@
+{
+  "threshold": 0.11,
+  "test_metrics": {
+    "auroc": 0.9999390302322948,
+    "precision": 0.9482758620689655,
+    "recall": 0.990990990990991,
+    "f1": 0.9691629955947136,
+    "brier_raw": 0.002935489589248272,
+    "brier_calibrated": 0.0008931805900580732,
+    "threshold": 0.11,
+    "n": 3214,
+    "n_traversable": 3103,
+    "n_hazard": 111
+  },
+  "model_name": "facebook/dinov2-small",
+  "hidden_size": 384
+}
